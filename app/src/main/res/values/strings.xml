@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Stillwork</string>
+    <string name="accessibility_service_label">Stillwork Focus Guard</string>
+    <string name="accessibility_service_description">Inspects foreground apps, video/audio players, and YouTube Shorts during active focus timers and work hours so distractions stay blocked.</string>
+
+    <string name="nav_focus">Focus</string>
+    <string name="nav_apps">Apps &amp; Rules</string>
+    <string name="nav_schedules">Schedules</string>
+
+    <string name="permission_accessibility_title">Enable Focus Guard</string>
+    <string name="permission_accessibility_subtitle">Required to block selected apps, YouTube Shorts, and in-app media playback during focus sessions.</string>
+    <string name="permission_accessibility_action">Open Settings</string>
+    <string name="permission_notification_title">Timer Notifications</string>
+    <string name="permission_notification_subtitle">Show a live countdown while strict focus lock is active.</string>
+    <string name="permission_notification_action">Allow</string>
+
+    <string name="focus_ready_title">Ready for deep work</string>
+    <string name="focus_strict_active_badge">Unbreakable Strict Lock</string>
+    <string name="focus_schedule_active_badge">Work Schedule Active</string>
+    <string name="focus_start_button">Start Strict Focus</string>
+    <string name="focus_custom_duration">Custom</string>
+    <string name="focus_session_label_hint">Session intent (e.g., Deep Work, Coding)</string>
+
+    <string name="shield_return_home">Return to Home</string>
+    <string name="shield_app_blocked_subtitle">This app is blocked while your focus lock is active.</string>
+    <string name="shield_feature_blocked_subtitle">This entertainment feature is locked during focus hours.</string>
+</resources>

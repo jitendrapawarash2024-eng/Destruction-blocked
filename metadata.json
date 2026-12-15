@@ -1,0 +1,6 @@
+{
+  "name": "Stillwork",
+  "description": "Calm dark-themed distraction blocker for work hours with universal per-app and in-app feature blocking, YouTube Shorts interception, and unbreakable strict focus timers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
